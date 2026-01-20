@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hwb(145 83% 12%);
+    padding: 30px;
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+
+}
+th,td{
+    padding: 12px;
+    border: 2px solid rgb(75, 21, 110));
+    text-align: center;
+}
+th{
+    background: dodgerblue;
+    color: #160420;
+}
+tr:hover{
+    background-color: blue;
+}
+h2{
+    color: #5d5064;
+    text-align: center;
+}
+body{
+    background-image: url(image/land-o-lakes-inc-5KSXpLJRw8o-unsplash.jpg);
+}
